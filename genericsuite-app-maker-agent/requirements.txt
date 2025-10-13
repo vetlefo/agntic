@@ -54,7 +54,7 @@ jsonpath-python==1.0.6
 jsonschema==4.23.0
 jsonschema-specifications==2024.10.1
 llama-cloud==0.1.11
-llama-index==0.12.14
+llama-index==0.13.0
 llama-index-agent-openai==0.4.3
 llama-index-cli==0.4.0
 llama-index-core==0.12.14
